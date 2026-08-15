@@ -1,3 +1,5 @@
+
+
 # answer-helper “学习强国《挑战答题》”辅助工具
 
 ## 使用
@@ -29,6 +31,8 @@ PostgreSQL 10
 新建表 qiangguo
 
 ```plsql
+CREATE EXTENSION IF NOT EXISTS pg_trgm;
+
 CREATE TABLE public.qiangguo
 (
     question text COLLATE pg_catalog."default" NOT NULL,
